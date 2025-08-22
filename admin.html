@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Admin Tobinu PRO</title><link rel="stylesheet" href="style.css"></head>
+<body>
+<header class="topbar"><div class="brand"><img src="assets/logo-192.png" alt=""><h1>Admin Panel</h1></div><nav><a href="index.html" class="btn">Customer</a><a href="dashboard.html" class="btn">Dashboard</a></nav></header>
+<main class="admin-main">
+  <section class="admin-form card">
+    <h2>Tambah / Edit Menu</h2>
+    <form id="itemForm">
+      <input type="hidden" id="itemId">
+      <label>Nama</label><input id="itemTitle" required>
+      <label>Deskripsi</label><input id="itemDesc">
+      <label>Harga</label><input id="itemPrice" type="number" required>
+      <label>Gambar</label><input type="file" id="itemImage" accept="image/*">
+      <div id="previewBox"></div>
+      <div class="form-actions"><button class="cta">Simpan</button><button type="button" id="btnReset" class="btn">Reset</button></div>
+    </form>
+  </section>
+
+  <section class="admin-list card">
+    <h2>Daftar Menu</h2><div id="itemsList"></div>
+    <h3>Users (Owner/Admin/Kasir)</h3>
+    <form id="userForm">
+      <label>Username</label><input id="userName" required>
+      <label>Password</label><input id="userPass" required>
+      <label>Role</label><select id="userRole"><option value="owner">Owner</option><option value="admin">Admin</option><option value="kasir">Kasir</option></select>
+      <div style="margin-top:8px"><button id="btnSaveUser" class="cta">Simpan User</button></div>
+    </form>
+    <div id="usersList"></div>
+    <div style="margin-top:12px"><button id="btnResetAll" class="btn">Reset ke Default</button></div>
+  </section>
+</main>
+<script src="admin_pro.js"></script>
+</body></html>

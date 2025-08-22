@@ -1,0 +1,23 @@
+[
+  {
+    "id": "m1",
+    "title": "Espresso",
+    "price": 12000,
+    "image": "assets/item-coffee.png",
+    "desc": "Single shot espresso."
+  },
+  {
+    "id": "m2",
+    "title": "Buttered Toast",
+    "price": 8000,
+    "image": "assets/item-toast.png",
+    "desc": "Crispy golden toast."
+  },
+  {
+    "id": "m3",
+    "title": "Orange Juice",
+    "price": 15000,
+    "image": "assets/item-juice.png",
+    "desc": "Freshly squeezed."
+  }
+]
